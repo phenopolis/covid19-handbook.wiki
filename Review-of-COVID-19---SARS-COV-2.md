@@ -1,5 +1,6 @@
 
 Please add your name here if you contribute to this document in any way:
+
 Cian Murphy (UCL, Croydon University Hospital) 
 Ron Finn (UCL)
 Ismail Moghul (UCL)
@@ -8,11 +9,17 @@ Jing Yu (Oxford)
 Jake Cross (NHS scientist)
 
 Similar initiatives/handbooks as ours:
+
 https://info.africarxiv.org/covid-19/
+
 https://tinyurl.com/COVID19-Africa-Response
+
 Global MediXchange for Combating COVID-19
+
 https://coronavirustechhandbook.com/home
+
 https://docs.google.com/document/u/0/d/13JfRRw1GEIKz4JCde8WcQBCHnu-7nn11P_z0dHov1eA/mobilebasic
+
 https://www.uptodate.com/contents/coronavirus-disease-2019-covid-19
 
 
@@ -33,7 +40,7 @@ the 3'-untranslated region (3'-UTR).
 
 Genomic Characterization of the 2019 Novel Human-Pathogenic Coronavirus Isolated From a Patient With Atypical Pneumonia After Visiting Wuhan Overall, the genome of 2019-nCoV has 89% nucleotide identity with bat SARS-like-CoVZXC21 and 82% with that of human SARS-CoV. The phylogenetic trees of their orf1a/b, Spike, Envelope, Membrane and Nucleoprotein also clustered closely with those of the bat, civet and human SARS coronaviruses. However, the external subdomain of Spike's receptor binding domain of 2019-nCoV shares only 40% amino acid identity with other SARS-related coronaviruses. Remarkably, its orf3b encodes a completely novel short protein. Furthermore, its new orf8 likely encodes a secreted protein with an alpha-helix, following with a beta-sheet(s) containing six strands. Learning from the roles of civet in SARS and camel in MERS, hunting for the animal source of 2019-nCoV and its more ancestral virus would be important for understanding the origin and evolution of this novel lineage B betacoronavirus. These findings provide the basis for starting further studies on pathogenesis, and optimizing the design of diagnostic, antiviral and vaccination strategies for this emerging infection. 
 
-The proximal origin of SARS-CoV-2
+## The proximal origin of SARS-CoV-2
 
 Comparison of alpha- and beta coronaviruses identifies two notable genomic features of SARS-CoV-2:
  (i) on the basis of structural studies  and biochemical experiments SARS-CoV-2 appears to be optimized for binding to the human receptor ACE2; 
@@ -41,7 +48,7 @@ Comparison of alpha- and beta coronaviruses identifies two notable genomic featu
 
 
  
-Computational predictions of protein structures associated with COVID-19
+## Computational predictions of protein structures associated with COVID-19
 Structure of proteins on surface of virus :
 M_protein (responsible for the transmembrane transport of nutrients, the bud release and the formation of envelope), UniProt VME1_WCPV, includes residues 11 - 203.
 Protein_3a, UniProt AP3A_WCPV, includes residues 38 - 233.
@@ -82,7 +89,7 @@ Evasion of host immunity.  Normally cells display their internal peptide on the 
 
 
 
-Protective host genetics
+# Protective host genetics
 
 
 The 50,000+ UK Biobank participants, who are all 40+ years of age, constitute a higher risk population and several must be already infected.  It would be good to find out who and to follow-up as they are all genotyped using Axiom array.
@@ -98,12 +105,12 @@ Individual Variation of the SARS-CoV2 Receptor ACE2 Gene Expression and Regulati
 The COVID19 coronavirus SARS-CoV2 spreading in Wuhan and now worldwide has been shown to use angiotensin-converting enzyme 2 ACE2 as its host cell receptor, like the severe acute respiratory syndrome coronavirus (SARS-CoV). Epidemiology studies found different sex and age groups have different susceptibility to infection, and very skewed severity and mortality of the virus infection, with male, old age, and comorbidity being the most inflicted. Here by analyzing GTEx and other public data in 30 tissues across thousands of individuals, we found significantly higher expression in Asian females compared to males and other ethnic groups, an age dependent ACE2 expression decrease and a highly significant decrease in type II diabetic patients.
 
 
-Detection 
+# Detection 
 
-SARS-CoV-2 diagnostic pipeline
+## SARS-CoV-2 diagnostic pipeline
 We are collating an overview of all SARS-CoV-2 tests commercially available or in development for the diagnosis of COVID-19. We cannot guarantee that this is a fully comprehensive list. The below is information directly submitted by test suppliers or obtained from publicly available sources, and is not independently verified. If you have queries or updates, please contact us.
 
-Viral particle detection with qPCR
+## Viral particle detection with qPCR
 The science behind coronavirus testing, and where the US went wrong
 
 A simple explanation on how the current qPCR test works:
@@ -184,8 +191,10 @@ One week after first symptoms and patients seem to be on the mend, cytokine stor
 Suggested treatment could be colchicine or other anti-inflammatory treatment after one week of first treatment.
 
 Virus-host interactome and proteomic survey of PMBCs from COVID-19 patients reveal potential virulence factors influencing SARS-CoV-2 pathogenesis
-The ongoing coronavirus disease (COVID-19) pandemic caused by Severe Acute Respiratory Syndrome Coronavirus-2 (SARS-CoV-2) is a global public health concern due to relatively easy person-to-person transmission and the current lack of effective antiviral therapy. However, the exact molecular mechanisms of SARS-CoV-2 pathogenesis remain largely unknown. We exploited an integrated proteomics approach to systematically investigate intra-viral and virus-host interactomes for the identification of unrealized SARS-CoV-2 host targets and participation of cellular proteins in the response to viral infection using peripheral blood mononuclear cells (PBMCs) isolated from COVID-19 patients. Using this approach, we elucidated 251 host proteins targeted by SARS-CoV-2 and more than 200 host proteins that are significantly perturbed in COVID-19 derived PBMCs. From the interactome, we further identified that non-structural protein nsp9 and nsp10 interact with NKRF, a NF-kB repressor, and may precipitate the strong IL-8/IL-6 mediated chemotaxis of neutrophils and overexuberant host inflammatory response observed in COVID-19 patients. Our integrative study not only presents a systematic examination of SARS-CoV-2-induced perturbation of host targets and cellular networks to reflect disease etiology, but also reveals insights into the mechanisms by which SARS-CoV-2 triggers cytokine storms and represents a powerful resource in the quest for therapeutic intervention. 
-Treatments
+The ongoing coronavirus disease (COVID-19) pandemic caused by Severe Acute Respiratory Syndrome Coronavirus-2 (SARS-CoV-2) is a global public health concern due to relatively easy person-to-person transmission and the current lack of effective antiviral therapy. However, the exact molecular mechanisms of SARS-CoV-2 pathogenesis remain largely unknown. We exploited an integrated proteomics approach to systematically investigate intra-viral and virus-host interactomes for the identification of unrealized SARS-CoV-2 host targets and participation of cellular proteins in the response to viral infection using peripheral blood mononuclear cells (PBMCs) isolated from COVID-19 patients. Using this approach, we elucidated 251 host proteins targeted by SARS-CoV-2 and more than 200 host proteins that are significantly perturbed in COVID-19 derived PBMCs. From the interactome, we further identified that non-structural protein nsp9 and nsp10 interact with NKRF, a NF-kB repressor, and may precipitate the strong IL-8/IL-6 mediated chemotaxis of neutrophils and overexuberant host inflammatory response observed in COVID-19 patients. Our integrative study not only presents a systematic examination of SARS-CoV-2-induced perturbation of host targets and cellular networks to reflect disease etiology, but also reveals insights into the mechanisms by which SARS-CoV-2 triggers cytokine storms and represents a powerful resource in the quest for therapeutic intervention.
+
+
+# Treatments
 
 Scrutinizing the SARS-CoV-2 protein information for the designing an effective vaccine encompassing both the T-cell and B-cell epitopes 
 
@@ -208,15 +217,15 @@ https://twitter.com/rplenge/status/1241734769681084416
 
 
 
-Chloroquine
+## Chloroquine
 Hydroxychloroquine, a less toxic derivative of chloroquine, is effective in inhibiting SARS-CoV-2 infection in vitro Influences the PH in blood and makes it harder for virus to infect. Long-term use not recommended due to side-effects such as retinopathy. - also QT interval/TDP, reduced seizure threshold 
 
-Favipiravir
+## Favipiravir
 https://amp.theguardian.com/world/2020/mar/18/japanese-flu-drug-clearly-effective-in-treating-coronavirus-says-china?CMP=share_btn_tw&__twitter_impression=true
 
 https://www.sciencedirect.com/science/article/pii/S2095809920300631
 
- lopinavir–ritonavir
+## lopinavir–ritonavir
 Covid-19 — The Search for Effective Therapy
 What we lack is a specific antiviral agent to treat the infected and, optimally, decrease viral shedding and subsequent transmission.
 One antiviral-drug candidate is a combination of the HIV protease inhibitors lopinavir and ritonavir. Lopinavir, which acts against the viral 3CL protease, has modest antiviral activity against SARS-CoV-2.1 Together with ritonavir, which increases drug bioavailability, it is in clinical trials, along with the immunomodulator interferon beta-1b, for the treatment of Middle East respiratory syndrome (MERS) (ClinicalTrials.gov number, NCT02845843). What makes lopinavir–ritonavir particularly attractive is that it is widely available and manufacturable to scale and that it could be prescribed immediately. In fact, there are several case reports and case series where this agent is being used against Covid-19. But does it work? No benefit was observed in the primary end point of time to clinical improvement: both groups required a median of 16 days. But the results for certain secondary end points are intriguing. A slightly lower number of deaths was seen in the lopinavir–ritonavir group, although this observation is difficult to interpret, given the small numbers and the fact that the standard-care group appears to have been sicker at baseline. Removing deaths in the lopinavir–ritonavir group that occurred after randomization but before the first dose of drug was given would provide a more encouraging result, but such a change is debatable, since no such removal occurred in the control group. On the other hand, the trial was an open-label one, and since the end points were being evaluated or influenced by clinicians who were aware of treatment assignment, they were susceptible to potential bias. It is important to note that both groups were heterogeneous and received various additional treatments, including other pharmacologic interventions such as interferon (11%) and glucocorticoids (34%).
