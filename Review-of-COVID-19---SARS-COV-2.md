@@ -25,7 +25,7 @@ https://www.uptodate.com/contents/coronavirus-disease-2019-covid-19
 
 # General intro to virus biology
 
- 
+ ![Virus cartoon](https://user-images.githubusercontent.com/3852020/81429092-35423300-9155-11ea-85d0-00c114ae2e17.png)
 
 ## Genome
 
