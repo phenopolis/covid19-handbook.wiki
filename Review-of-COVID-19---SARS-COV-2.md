@@ -1,12 +1,12 @@
 
 Please add your name here if you contribute to this document in any way:
 
-Cian Murphy (UCL, Croydon University Hospital) 
-Ron Finn (UCL)
-Ismail Moghul (UCL)
-Nikolas Pontikos (UCL)
-Jing Yu (Oxford)
-Jake Cross (NHS scientist)
+- Cian Murphy (UCL, Croydon University Hospital) 
+- Ron Finn (UCL)
+- Ismail Moghul (UCL)
+- Nikolas Pontikos (UCL)
+- Jing Yu (Oxford)
+- Jake Cross (NHS scientist)
 
 Similar initiatives/handbooks as ours:
 
